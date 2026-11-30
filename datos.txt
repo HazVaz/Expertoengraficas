@@ -1,0 +1,6 @@
+elipse, 18, 13, 5, 3
+#elip, x, y, a, b
+linea, 5, -1, -10, 10
+#lin, m, b, x_min, x_max
+parabola, 123, 56, 0.5, 100, 160
+#para, h, k, p, x_min, x_max
